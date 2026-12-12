@@ -1,0 +1,9 @@
+{
+  "name": "pepeupz-battle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PepeUpz Battle — сервер комнат и приложение",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
